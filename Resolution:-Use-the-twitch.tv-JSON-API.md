@@ -1,0 +1,1 @@
+Resolution: Use the twitch.tv JSON API
