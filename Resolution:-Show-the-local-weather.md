@@ -1,0 +1,1 @@
+Resolution: Show the local weather
