@@ -26,7 +26,12 @@ Fulfill the below user stories. Use whichever libraries or APIs you need. Give i
 * Bootstrap was used to design the buttons.
 
 * Documentation of Twitter used:
-[https://dev.twitter.com/web/tweet-button/web-intent](https://dev.twitter.com/web/tweet-button/web-intent)
+
+  * [https://dev.twitter.com/web/tweet-button/web-intent](https://dev.twitter.com/web/tweet-button/web-intent)
+
+  * [https://about.twitter.com/es/resources/buttons#hashtag](https://about.twitter.com/es/resources/buttons#hashtag)
+
 
 ## Obtained Result
 Result: [See](https://marweb.neocities.org/FCC/Quotes/index.html)
+
