@@ -21,7 +21,9 @@ Fulfill the below user stories. Use whichever libraries or APIs you need. Give i
 
 * JQuery was used to work with the elements.
 
-* I get a random quote from the array:  `randomNumber = Math.floor(Math.random()*quote.length);`
+* I get a random quote from the array: 
+
+ `randomNumber = Math.floor(Math.random()*quote.length);`
 
 * Bootstrap was used to design the buttons.
 
